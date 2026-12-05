@@ -19,8 +19,8 @@ privacy as the default rather than a feature.
   <a href="mailto:ale_bnes@nezzontli.xyz">
     <img src="https://img.shields.io/badge/Email-ale__bnes%40nezzontli.xyz-8B5CF6?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://codeberg.org/Richard7987/gpg-keys/raw/branch/main/ale_bnes.pub.asc">
-    <img src="https://img.shields.io/badge/GPG_Key-8A0A14D7-8B5CF6?style=for-the-badge&logo=gnuprivacyguard&logoColor=white" alt="GPG Key"/>
+  <a href="https://github.com/Richard7987.gpg">
+    <img src="https://img.shields.io/badge/GPG_Key-96D0BBE0-8B5CF6?style=for-the-badge&logo=gnuprivacyguard&logoColor=white" alt="GPG Key"/>
   </a>
   <a href="https://masto.es/@negasonic69">
     <img src="https://img.shields.io/badge/Mastodon-%40negasonic69%40masto.es-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon"/>
