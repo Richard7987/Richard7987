@@ -1,9 +1,9 @@
 {
   "user": "Richard7987",
-  "generated_at": "2026-12-17T13:18:57Z",
+  "generated_at": "2026-12-18T12:55:26Z",
   "range": {
     "start": "2025-12-14",
-    "end": "2026-12-17"
+    "end": "2026-12-18"
   },
   "weeks": [
     [
@@ -480,7 +480,7 @@
       0,
       1,
       0,
-      -1,
+      0,
       -1
     ]
   ],
@@ -2379,12 +2379,17 @@
       "date": "2026-12-17",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "level": 0,
+      "count": 0
     }
   ],
   "stats": {
     "total": 1262,
     "active_days": 130,
-    "current_streak": 1,
+    "current_streak": 0,
     "longest_streak": 13,
     "best_day": {
       "date": "2026-11-01",
