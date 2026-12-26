@@ -1,9 +1,9 @@
 {
   "user": "Richard7987",
-  "generated_at": "2026-12-25T13:57:55Z",
+  "generated_at": "2026-12-26T13:19:26Z",
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-25"
+    "end": "2026-12-26"
   },
   "weeks": [
     [
@@ -480,8 +480,8 @@
       3,
       2,
       0,
-      0,
-      -1
+      1,
+      0
     ]
   ],
   "month_labels": [
@@ -2373,7 +2373,7 @@
     {
       "date": "2026-12-23",
       "level": 2,
-      "count": 12
+      "count": 13
     },
     {
       "date": "2026-12-24",
@@ -2382,14 +2382,19 @@
     },
     {
       "date": "2026-12-25",
+      "level": 1,
+      "count": 2
+    },
+    {
+      "date": "2026-12-26",
       "level": 0,
       "count": 0
     }
   ],
   "stats": {
-    "total": 1355,
-    "active_days": 136,
-    "current_streak": 0,
+    "total": 1358,
+    "active_days": 137,
+    "current_streak": 1,
     "longest_streak": 13,
     "best_day": {
       "date": "2026-11-01",
